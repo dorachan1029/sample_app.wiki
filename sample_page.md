@@ -5,7 +5,7 @@
 # 手順１
 こうやってこうやって
 
-~~~request
+~~~xml
 <xml>
 <xml>
 <xml>
